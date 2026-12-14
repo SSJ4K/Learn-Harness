@@ -1,0 +1,484 @@
+{
+	"src_6f2c7dcf7706": {
+		"id": "src_6f2c7dcf7706",
+		"filePath": "week01.pdf",
+		"importedAt": "2026-11-13T21:56:45.564Z",
+		"extractions": [
+			{
+				"startedAt": 1794606268559,
+				"at": "2026-11-13T21:44:29.330Z",
+				"durationMs": 771,
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 0,
+								"outputTokens": 0,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 0,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "unknown",
+						"steps": []
+					}
+				}
+			},
+			{
+				"startedAt": 1794606269332,
+				"at": "2026-11-13T21:44:29.628Z",
+				"durationMs": 296,
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 0,
+								"outputTokens": 0,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 0,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "unknown",
+						"steps": []
+					}
+				}
+			},
+			{
+				"startedAt": 1794607005567,
+				"at": "2026-11-13T21:57:28.517Z",
+				"durationMs": 42950,
+				"stats": {
+					"nodes": 28,
+					"chains": 1
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 2738,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 8940,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 264
+							},
+							{
+								"inputTokens": 2,
+								"outputTokens": 2549,
+								"cacheReadTokens": 8940,
+								"cacheWriteTokens": 2890,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 120,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 6264,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 70
+							}
+						]
+					}
+				}
+			},
+			{
+				"startedAt": 1794607048519,
+				"at": "2026-11-13T21:58:01.084Z",
+				"durationMs": 32566,
+				"stats": {
+					"nodes": 19,
+					"chains": 2
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 3298,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 7542,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 924
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 363,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 8868,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 285
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_445ac768fe95": {
+		"id": "src_445ac768fe95",
+		"filePath": "Responsible and Ethical AI  Week 1.pdf",
+		"importedAt": "2026-11-13T23:39:49.149Z",
+		"extractions": [
+			{
+				"startedAt": 1794613189151,
+				"at": "2026-11-13T23:40:02.542Z",
+				"durationMs": 13391,
+				"stats": {
+					"nodes": 11,
+					"chains": 2
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 1219,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 4717,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 157,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 10059,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 82
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_d7d94cc986d6": {
+		"id": "src_d7d94cc986d6",
+		"filePath": "Responsible Artificial Intelligence – from Principles to Practice.pdf",
+		"importedAt": "2026-11-14T00:19:20.499Z",
+		"extractions": [
+			{
+				"startedAt": 1794615560500,
+				"at": "2026-11-14T00:19:48.643Z",
+				"durationMs": 28143,
+				"stats": {
+					"nodes": 20,
+					"chains": 5
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 2644,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 7301,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 675
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 171,
+								"cacheReadTokens": 0,
+								"cacheWriteTokens": 12854,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 121
+							}
+						]
+					}
+				}
+			},
+			{
+				"startedAt": 1794615588645,
+				"at": "2026-11-14T00:20:02.017Z",
+				"durationMs": 13373,
+				"stats": {
+					"nodes": 8,
+					"chains": 4
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 871,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 3674,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 204,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 6505,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 154
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_9dfc36d701e8": {
+		"id": "src_9dfc36d701e8",
+		"filePath": "Responsible and Ethical Week 2.pdf",
+		"importedAt": "2026-11-14T00:21:00.291Z",
+		"extractions": [
+			{
+				"startedAt": 1794615660292,
+				"at": "2026-11-14T00:21:18.960Z",
+				"durationMs": 18668,
+				"stats": {
+					"nodes": 15,
+					"chains": 2
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 1560,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 2576,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 0
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 215,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 9504,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 140
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_a38cede2741f": {
+		"id": "src_a38cede2741f",
+		"filePath": "Responsible and Ethical Week 3.pdf",
+		"importedAt": "2026-11-14T00:35:50.335Z",
+		"extractions": [
+			{
+				"startedAt": 1794616550337,
+				"at": "2026-11-14T00:36:06.848Z",
+				"durationMs": 16511,
+				"stats": {
+					"nodes": 10,
+					"chains": 0
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 1348,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 1887,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 195
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 281,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 9737,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 203
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_3d1225f37708": {
+		"id": "src_3d1225f37708",
+		"filePath": "Responsible and Ethical Week 4.pdf",
+		"importedAt": "2026-11-14T00:36:50.224Z",
+		"extractions": [
+			{
+				"startedAt": 1794616610226,
+				"at": "2026-11-14T00:37:34.373Z",
+				"durationMs": 44148,
+				"stats": {
+					"nodes": 39,
+					"chains": 12
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 4625,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 3521,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 985
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 474,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 30264,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 349
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_b5472ddc37c0": {
+		"id": "src_b5472ddc37c0",
+		"filePath": "Advanced Algorithms Week 1.pdf",
+		"importedAt": "2026-11-14T00:38:38.808Z",
+		"extractions": [
+			{
+				"startedAt": 1794616718809,
+				"at": "2026-11-14T00:39:05.702Z",
+				"durationMs": 26893,
+				"stats": {
+					"nodes": 29,
+					"chains": 8
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 2979,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 5760,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 584
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 80,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 19994,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 30
+							}
+						]
+					}
+				}
+			}
+		]
+	},
+	"src_eda24ddf38bd": {
+		"id": "src_eda24ddf38bd",
+		"filePath": "Advanced Algorithms Week 2.pdf",
+		"importedAt": "2026-11-14T00:41:02.356Z",
+		"extractions": [
+			{
+				"startedAt": 1794616862358,
+				"at": "2026-11-14T00:41:43.127Z",
+				"durationMs": 40769,
+				"stats": {
+					"nodes": 27,
+					"chains": 9
+				},
+				"stages": {
+					"extractor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 4710,
+								"cacheReadTokens": 2184,
+								"cacheWriteTokens": 5088,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 1427
+							}
+						]
+					},
+					"auditor": {
+						"model": "anthropic:claude-opus-5-5",
+						"steps": [
+							{
+								"inputTokens": 4,
+								"outputTokens": 214,
+								"cacheReadTokens": 2090,
+								"cacheWriteTokens": 12560,
+								"cacheWrite1hTokens": 0,
+								"reasoningTokens": 112
+							}
+						]
+					}
+				}
+			}
+		]
+	}
+}

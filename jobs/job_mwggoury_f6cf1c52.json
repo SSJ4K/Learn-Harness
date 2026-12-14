@@ -1,0 +1,87 @@
+{
+	"id": "job_mwggoury_f6cf1c52",
+	"kind": "pdf",
+	"chatId": "chat_mwggodro_d1dd8536",
+	"toolCallId": "toolu_01Nc3MyJUASXjp5hkxAxWzYF",
+	"input": {
+		"path": "Downloads/Responsible and Ethical Week 3.pdf",
+		"question": "Give a complete, structured summary of every topic in this lecture, with page citations: definitions of AI governance, its areas, pillars, principles, values (Marwala), internal vs external accountable-AI frameworks (list each framework and its components), algorithmic audit (definition, types, steps), EU AI Act risk categories with examples, recommendations for effective AI governance, and any case studies, examples, or lists. Preserve exact lists and terminology as the slides use them."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-14T13:48:57.166Z",
+	"updatedAt": "2026-11-14T13:53:08.697Z",
+	"usage": {
+		"model": "anthropic:claude-opus-5-5",
+		"inputTokens": 10,
+		"outputTokens": 2352,
+		"cacheReadTokens": 4202,
+		"cacheWriteTokens": 19878,
+		"reasoningTokens": 38,
+		"cacheWrite1hTokens": 0,
+		"steps": 3,
+		"calls": [
+			{
+				"inputTokens": 4,
+				"outputTokens": 28,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 1912,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 2,
+				"outputTokens": 199,
+				"cacheReadTokens": 1912,
+				"cacheWriteTokens": 378,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 4,
+				"outputTokens": 2125,
+				"cacheReadTokens": 2290,
+				"cacheWriteTokens": 17588,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 38
+			}
+		],
+		"lastStep": {
+			"inputTokens": 4,
+			"outputTokens": 2125,
+			"cacheReadTokens": 2290,
+			"cacheWriteTokens": 17588,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 38
+		}
+	},
+	"result": {
+		"path": "C:\\Users\\tonyg\\Downloads\\Responsible and Ethical Week 3.pdf",
+		"question": "Give a complete, structured summary of every topic in this lecture, with page citations: definitions of AI governance, its areas, pillars, principles, values (Marwala), internal vs external accountable-AI frameworks (list each framework and its components), algorithmic audit (definition, types, steps), EU AI Act risk categories with examples, recommendations for effective AI governance, and any case studies, examples, or lists. Preserve exact lists and terminology as the slides use them.",
+		"brief": "This is a short, 17-slide deck (MAI5102, Lecture 3, Dr. Andreasa Morris-Martin, University of Guyana) (p. 1). It covers everything you asked about except one thing: there is no algorithmic audit section. Algorithmic audits come up in only one bullet, and the slides never give audit types or steps (p. 8).\n\n**Session objectives (p. 2):** \"Understand what legal compliance in AI means; Discuss examples of legal challenges to AI use; Be introduced to the EU AI act; Be exposed to frameworks for Accountable AI; Understand the principles behind AI Governance.\"\n\n**Legal compliance in AI and the case examples (pp. 3–4):** Slide 3 links a video, \"Legal Compliance in the Age of AI,\" by Nerijus Švelstys, Senior Legal Counsel @ Oxylabs (Oxycon) (p. 3). Slide 4, \"Thoughts from the presentation…\", lists class reactions. These hold the deck's only case examples:\n- Air Canada: it \"should have been ordered to pay more after they tried denying accountability for their chatbot.\"\n- Copyright disputes over training data: \"who owns publicly published materials on the web?, is consent required for these materials…\"\n- Other points: \"Prohibited AI\"; \"Laws do not necessarily provide the security blanket we assume\"; \"misuse of AI can lead to lawsuits\"; \"AI regulation pros outweigh the cons\"; establish a global legal framework \"now and update it as development continues\"; \"Verification is an important step in designing models including source of data\" (p. 4).\n\n**EU AI Act risk categories (pp. 5–6):** Slide 5 is an \"At a glance\" video link (p. 5). Slide 6 shows a risk pyramid sourced from trail-ml.com (p. 6):\n1. **Unacceptable Risk**: \"Highest level of risk prohibited in the EU.\" Examples: \"subliminal manipulation or general social scoring.\"\n2. **High Risk**: \"Most regulated AI systems, as these have the potential to cause significant harm if they fail or are misused.\" Examples: \"law enforcement or recruiting.\"\n3. **Limited Risk**: \"AI systems with a risk of manipulation or deceit.\" Examples: \"chatbots or emotion recognition systems.\" \"Humans must be informed about their interaction with the AI.\"\n4. **Minimal Risk**: \"All other AI systems.\" Example: \"a spam filter, which can be deployed without additional restrictions.\"\n\n**Frameworks for Accountable AI – Internal (Collina et al., 2023) (p. 7):**\n- **Impact Assessment**: \"determine beneficial and harmful impacts beforehand\"\n- **Risk Monitoring**: \"monitor metrics that track risks, execute audits\"\n- **Incident Response**: \"plan to investigate, document and remediate situation\"\n- **Accountability Mapping**: \"map clarifying responsibilities of different stakeholders\"\n\n**Frameworks for Accountable AI – External (Collina et al., 2023) (p. 8):**\n- **Establish Ethics Boards**: \"review AI systems adherence to standards and regulations pre and post deployment. Can also set standards.\"\n- **Implement Algorithmic Audits**: \"third party audits of datasets, algorithms and outputs to detect issues such as inaccuracies and biases.\" This bullet is everything the deck says about algorithmic audits.\n- **Enforce Explainability**: \"require that AI systems be transparent about purpose, data sources, capabilities and limitations\"\n- **Engage Impacted Groups**: the slide's description is \"map clarifying responsibilities of different stakeholders.\" That is word-for-word the Accountability Mapping text from p. 7, so it is probably a copy-paste error on the slide.\n\n**AI governance definition (IBM) (p. 9):** \"the processes, standards and guardrails that help ensure AI systems and tools are safe and ethical.\" It is \"Inclusive of: Policies, Frameworks, Practices.\"\n\n**Pillars (p. 10):** \"Privacy and Security\"; \"Fairness and explainability\"; \"Ethics and Accountability\" (source: leadersinaisummit.com).\n\n**Principles (p. 11, University of San Diego):** Transparency; AI accountability; Fairness; Ethics in AI.\n\n**Values (p. 11, Marwala 2024):** Transparency; Truth; Safety and Security; Ethics; Privacy.\n\n**AI Governance Models (p. 12):** Marwala's \"Figure 1 AI governance hierarchy for action\" is a pyramid. From base to top: AI Values → Human Behaviour → Mechanisms → Institutional Structures → Policy and Regulations → Standards → Laws.\n\n**AI Governance Areas (p. 13):** Data; Algorithms; Computing Systems/Technologies; Applications. These appear in \"Figure 2 AI governance model (Marwala, 2024).\" The figure shows them as a flow (Data → Algorithms → Computing → Applications) placed inside rings labelled with the seven hierarchy levels.\n\n**Recommendations for Effective AI Governance – Marwala (2024) (p. 14):**\n1. Define values of AI\n2. Develop culture that maximises benefits while reducing risks\n3. Implement strategies that foster the culture\n4. Implement frameworks and governance structures to regulate AI\n5. Establish policies and regulations to control AI\n6. Establish AI standards\n7. Create legislations\n8. Govern data, algorithms, computing systems and AI applications\n\n**Wrap-up (pp. 15–17):** The summary slide lists Legal Compliance in AI, EU AI Act (levels of risk), Frameworks for accountable AI, and AI Governance (p. 15). The references are Collina, Sayyadi & Provitera (2023), *California Management Review*, and Marwala (2023) on Medium (p. 16). Note the date mismatch: the slides cite Marwala as 2024, but the reference list gives 2023. The deck ends with a \"Questions\" slide (p. 17).\n\nPages consulted: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17",
+		"pagesRead": [
+			3,
+			4,
+			5,
+			6,
+			12,
+			13,
+			15,
+			17
+		],
+		"pagesConsulted": [
+			3,
+			4,
+			5,
+			6,
+			12,
+			13,
+			15,
+			17
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

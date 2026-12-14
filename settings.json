@@ -1,0 +1,32 @@
+{
+	"version": 1,
+	"claudeCode": {
+		"enabled": true
+	},
+	"appearance": {
+		"theme": "gruvbox-dark"
+	},
+	"models": {
+		"strong": {
+			"model": {
+				"provider": "claude-code",
+				"id": "sonnet"
+			},
+			"thinkingLevel": "medium"
+		},
+		"cheap": {
+			"model": {
+				"provider": "anthropic",
+				"id": "claude-opus-5-5"
+			},
+			"thinkingLevel": "medium"
+		},
+		"vision": {
+			"model": {
+				"provider": "anthropic",
+				"id": "claude-opus-5-5"
+			},
+			"thinkingLevel": "medium"
+		}
+	}
+}

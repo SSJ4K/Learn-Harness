@@ -1,0 +1,97 @@
+{
+	"id": "job_mwin3ay4_33397b46",
+	"kind": "pdf",
+	"chatId": "chat_mwimgkw3_97f94341",
+	"toolCallId": "toolu_012sUFPgwstqSSrnBi3yxHzr",
+	"input": {
+		"path": "Downloads/Lecture1-Supplementary-Notes.pdf",
+		"question": "This is an Advanced Algorithms Week 1 worksheet / supplementary notes. List EVERY exercise or question in the document, verbatim or near-verbatim, with page numbers and numbering. For each, note the topic (sets, relations, functions, direct proof, contrapositive, contradiction, counter-example, induction, loop invariants, algorithm correctness, Russian peasant multiplication, or other) and what kind of answer is expected (proof, calculation, true/false, trace). Also list any topics the notes teach that go beyond: sets, relations (reflexive/symmetric/transitive/equivalence), functions (injective/surjective/bijective), direct proof, contrapositive, contradiction, counter-example, induction (sum of first n integers), loop invariants (find-max), Russian peasant multiplication. Note any worked solutions provided."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-16T02:23:41.356Z",
+	"updatedAt": "2026-11-16T02:24:09.101Z",
+	"usage": {
+		"model": "anthropic:claude-opus-5-5",
+		"inputTokens": 12,
+		"outputTokens": 2653,
+		"cacheReadTokens": 10402,
+		"cacheWriteTokens": 22764,
+		"reasoningTokens": 229,
+		"cacheWrite1hTokens": 0,
+		"steps": 4,
+		"calls": [
+			{
+				"inputTokens": 4,
+				"outputTokens": 28,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 2043,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 2,
+				"outputTokens": 51,
+				"cacheReadTokens": 2043,
+				"cacheWriteTokens": 250,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 2,
+				"outputTokens": 276,
+				"cacheReadTokens": 2293,
+				"cacheWriteTokens": 3773,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 54
+			},
+			{
+				"inputTokens": 4,
+				"outputTokens": 2298,
+				"cacheReadTokens": 6066,
+				"cacheWriteTokens": 16698,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 175
+			}
+		],
+		"lastStep": {
+			"inputTokens": 4,
+			"outputTokens": 2298,
+			"cacheReadTokens": 6066,
+			"cacheWriteTokens": 16698,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 175
+		}
+	},
+	"result": {
+		"path": "C:\\Users\\tonyg\\Downloads\\Lecture1-Supplementary-Notes.pdf",
+		"question": "This is an Advanced Algorithms Week 1 worksheet / supplementary notes. List EVERY exercise or question in the document, verbatim or near-verbatim, with page numbers and numbering. For each, note the topic (sets, relations, functions, direct proof, contrapositive, contradiction, counter-example, induction, loop invariants, algorithm correctness, Russian peasant multiplication, or other) and what kind of answer is expected (proof, calculation, true/false, trace). Also list any topics the notes teach that go beyond: sets, relations (reflexive/symmetric/transitive/equivalence), functions (injective/surjective/bijective), direct proof, contrapositive, contradiction, counter-example, induction (sum of first n integers), loop invariants (find-max), Russian peasant multiplication. Note any worked solutions provided.",
+		"brief": "I went through all 9 pages, which are titled \"MAI5101: Advanced Algorithms — Lecture 1 Supplementary Notes — Induction and Loop Invariants.\" There are **11 exercises**, in two numbered lists under \"3. Practice Problems\" (pp. 7–9). The notes say outright: \"No solutions are provided below — work through these on your own\" (p. 7). Every exercise asks for a **proof**. None asks for a calculation, a true/false answer or a trace.\n\n**Induction exercises (all p. 7, answer: proof by induction)**\n1. \"Prove that Σ_{i=1}^{n} i² = n(n+1)(2n+1)/6 for all n ≥ 1.\" — induction (summation identity)\n2. \"Prove that Σ_{i=1}^{n} i³ = (n(n+1)/2)² for all n ≥ 1.\" — induction (summation identity)\n3. \"Prove that n³ − n is divisible by 6 for all integers n ≥ 0.\" — induction (divisibility)\n4. \"Prove that 2ⁿ > n² for all integers n ≥ 5.\" — induction (inequality)\n5. \"Prove that a set with n elements has exactly 2ⁿ subsets, for all n ≥ 0.\" It adds: \"This is the fact behind the O(2^N) brute-force bound you'll see in the Knapsack problem — Lecture 6.\" — induction, touching on sets and counting\n6. \"Prove that Σ_{i=1}^{n} 1/(i(i+1)) = n/(n+1) for all n ≥ 1.\" — induction (telescoping sum)\n\n**Loop-invariant exercises (answer: state an invariant, then prove it with Initialization, Maintenance and Termination)**\n1. `array_sum(A)`, a while loop that adds up the elements: \"State a loop invariant for the while loop and prove the function is correct (Initialization, Maintenance, Termination).\" (p. 7) — loop invariants\n2. `count_greater(A, threshold)`, which counts elements strictly greater than the threshold: \"State and prove a loop invariant establishing correctness.\" (pp. 7–8) — loop invariants\n3. `selection_sort(A)`, which \"repeatedly finds the minimum of the unsorted suffix and swaps it into place\": \"State a loop invariant for the outer for loop and prove the algorithm sorts the array correctly.\" (p. 8) — loop invariants for a sorting algorithm\n4. `fast_power(a, n)`, which computes aⁿ by repeated squaring: \"State a loop invariant (hint: it should look similar to the one for Russian Peasant multiplication above, but with multiplication/squaring in place of addition/doubling) and prove correctness.\" (p. 8) — loop invariants, a variant of Russian peasant multiplication\n5. `second_largest(A)`, for an array of at least two distinct elements: \"State a loop invariant for the for loop and prove the function returns the correct value. (As part of this, be precise about what 'largest' and 'second' mean relative to the prefix processed so far.)\" (p. 9) — loop invariants\n\n**Worked solutions (examples, not exercises)**\n- Induction Example 1: Σ_{i=0}^{n} 2ⁱ = 2ⁿ⁺¹ − 1 (p. 1).\n- Induction Example 2: n! > 2ⁿ for n ≥ 4. A note says this is how to justify \"n! grows faster than 2ⁿ, which grows faster than n²\" for Big-O in Lecture 2 (p. 2).\n- Induction Example 3: correctness of the recursive `fact(n)`. This sets up how Merge Sort will be proved in Lecture 3 (pp. 2–3).\n- Russian Peasant multiplication (\"Lecture 1, Practice 1\"): the invariant is result + a·b = a₀·b₀. The full Initialization / Maintenance / Termination proof splits into odd-b and even-b cases (pp. 3–4).\n- Insertion Sort (\"Lecture 1, Practice 2 / Lecture 2 preview\"): the invariant is that A[0..i−1] holds the original elements in sorted order, with a full three-part proof (pp. 4–5).\n- Linear search: the invariant is \"target does not appear in A[0..i−1],\" a *negative* invariant. The notes contrast it with find_max (pp. 5–6).\n- Binary search: the invariant is \"if target is in A, it is in A[low..high],\" with a three-part proof (p. 6).\n- The heading \"Example 3\" is used twice, once for factorial and once for linear search (pp. 2, 5).\n\n**Topics beyond your baseline list**\n- Induction with a base case other than 1 (n ≥ 4, n ≥ 5), on inequalities, linked to asymptotic growth and Big-O (pp. 2, 7).\n- Induction used to prove a recursive algorithm correct (pp. 2–3).\n- The mapping between loop invariants and induction: Initialization ↔ base case, Maintenance ↔ inductive step, plus Termination (p. 3).\n- Insertion Sort, linear search and binary search invariants (pp. 4–6).\n- Selection Sort, fast exponentiation and second-largest as exercises (pp. 8–9).\n- Advice on how to find an invariant: look for a quantity that stays the same while work moves from \"what's left to process\" to \"what's been finalized\" (pp. 4, 9).\n- Forward references to the Knapsack O(2^N) bound and to Lectures 2, 3 and 6 (pp. 2–3, 7, 9).\n- The notes say CLRS-style three-part proofs are expected on homework and the midterm (p. 5).\n\n**What the document does not contain**\nThere is no content or exercise on relations (reflexive/symmetric/transitive/equivalence), on functions (injective/surjective/bijective), or on direct proof, contrapositive, contradiction or counter-example. Sets come up only in induction Q5 (p. 7). The sum of the first n integers is not worked as an example; the closest are the geometric series (p. 1) and the exercises on sums of squares and cubes (p. 7). find_max is only referred to, never worked (pp. 3, 6).\n\nPages consulted: 1, 2, 3, 4, 5, 6, 7, 8, 9",
+		"pagesRead": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9
+		],
+		"pagesConsulted": [
+			1,
+			2,
+			3,
+			4,
+			5,
+			6,
+			7,
+			8,
+			9
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}

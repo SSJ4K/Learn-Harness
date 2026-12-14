@@ -1,0 +1,99 @@
+{
+	"id": "job_mwgz890t_62454628",
+	"kind": "pdf",
+	"chatId": "chat_mwguwpat_d82f457f",
+	"toolCallId": "toolu_01M2UZtiEdmZX854w4apUR9Q",
+	"input": {
+		"path": "Downloads/Responsible and Ethical Week 4.pdf",
+		"question": "On the slides about AI bias: what are the \"three sources of AI bias\" and the \"remedies by bias source\"? Also what do the slides say about the limits of technical bias fixes, and about ethics/fairness as renegotiated equilibria (dynamic negotiation)? Also list the stakeholders / forms of transparency under IEEE 7001 as given in the slides. Quote the slide wording closely, with page numbers."
+	},
+	"status": "done",
+	"activity": "finished",
+	"createdAt": "2026-11-14T22:27:55.181Z",
+	"updatedAt": "2026-11-14T22:28:22.428Z",
+	"usage": {
+		"model": "anthropic:claude-opus-5-5",
+		"inputTokens": 16,
+		"outputTokens": 2577,
+		"cacheReadTokens": 17545,
+		"cacheWriteTokens": 15260,
+		"reasoningTokens": 123,
+		"cacheWrite1hTokens": 0,
+		"steps": 5,
+		"calls": [
+			{
+				"inputTokens": 4,
+				"outputTokens": 28,
+				"cacheReadTokens": 0,
+				"cacheWriteTokens": 1897,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 2,
+				"outputTokens": 61,
+				"cacheReadTokens": 1897,
+				"cacheWriteTokens": 599,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 0
+			},
+			{
+				"inputTokens": 2,
+				"outputTokens": 1139,
+				"cacheReadTokens": 2496,
+				"cacheWriteTokens": 3483,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 56
+			},
+			{
+				"inputTokens": 4,
+				"outputTokens": 173,
+				"cacheReadTokens": 5979,
+				"cacheWriteTokens": 1194,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 54
+			},
+			{
+				"inputTokens": 4,
+				"outputTokens": 1176,
+				"cacheReadTokens": 7173,
+				"cacheWriteTokens": 8087,
+				"cacheWrite1hTokens": 0,
+				"reasoningTokens": 13
+			}
+		],
+		"lastStep": {
+			"inputTokens": 4,
+			"outputTokens": 1176,
+			"cacheReadTokens": 7173,
+			"cacheWriteTokens": 8087,
+			"cacheWrite1hTokens": 0,
+			"reasoningTokens": 13
+		}
+	},
+	"result": {
+		"path": "C:\\Users\\tonyg\\Downloads\\Responsible and Ethical Week 4.pdf",
+		"question": "On the slides about AI bias: what are the \"three sources of AI bias\" and the \"remedies by bias source\"? Also what do the slides say about the limits of technical bias fixes, and about ethics/fairness as renegotiated equilibria (dynamic negotiation)? Also list the stakeholders / forms of transparency under IEEE 7001 as given in the slides. Quote the slide wording closely, with page numbers.",
+		"brief": "I'd already pulled the text from all 30 pages before the first brief. I've now also viewed the six key slides as images (pp. 3, 10, 23, 24, 26, 27), and their wording matches the extracted text exactly. Everything below is quoted from the slides.\n\n**Three Sources of AI Bias** (p. 24):\n1. \"Implicit: Absorbed automatically by ML from ordinary culture.\"\n2. \"Accidental: Introduced through ignorance by insufficiently diverse development teams.\"\n3. \"Deliberate: Introduced intentionally as a part of the development process (planning or implementation.)\"\n\n**Remedies by bias source.** The slide is titled \"One Difference: How We Deal With Them\" (p. 26):\n- \"Implicit: compensate with design, architecture\"\n- \"Accidental: diversify work force, test, log, iterate, improve.\"\n- \"Deliberate: audits, regulation, accountability.\"\n\nJust before this, the slide \"Does the source of the bias matter?\" uses real cases. Examples include a cheap plastic mask that \"works better with a face detector than your actual face\" (Joy Buolamwini) and searches for your name that \"offer ads for criminal records\" (Latanya Sweeney) (p. 25).\n\n**Limits of technical bias fixes.** The slide is titled \"Fixing implicit bias?\" (p. 27): \"Approaches assume biases are enumerable, and fairness desiderata are consistent and coherent. Neither is true.\" An earlier slide, \"Critical Implication,\" says: \"Stereotypes are culturally determined. No algorithmic way to discriminate stereotype from bias!\" It then defines \"Fairness: showing no bias/prejudice\" (p. 23).\n\nThat slide builds on definitions credited to Caliskan, Bryson & Narayanan 2017 (p. 21):\n- \"Bias: expectations derived from experience regularities in the world.\"\n- \"Stereotype: biases based on regularities we do not wish to persist.\"\n- \"Prejudice: acting on stereotypes.\"\n\n**Ethics and fairness as renegotiated equilibria (dynamic negotiation):**\n- \"Ethics is determined by and determines a society – a constantly renegotiated set of equilibria.\" The next point is \"Regulation is a part of ethics\" (p. 3).\n- \"Fairness and ethics are a dynamic form of human cooperation: an ever-changing complex negotiation of inconsistent human desires.\" (p. 27)\n\n**IEEE 7001 forms of transparency** (p. 10): \"IEEE 7001 identifies (at least) four forms of transparency needed for AI: engineering (design and maintenance), user, professional (AI plumbers), and legal.\" The same slide says \"Transparent here implies clarity\" and \"Not just open sourcing code,\" because open code is \"Not sufficient: code (& ML) can be opaque\" and \"Not necessary: Medicine well-regulated.\"\n\nThe slides call these four \"forms of transparency\"; they don't give a separate list of stakeholders. The four names imply the audiences: engineers, users, professionals (\"AI plumbers\") and legal. A related slide on accountability says that when a product causes damage, it is the fault of either \"the owner/operator, or the manufacturer\" (p. 11).\n\nPages consulted: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30",
+		"pagesRead": [
+			3,
+			10,
+			23,
+			24,
+			26,
+			27
+		],
+		"pagesConsulted": [
+			3,
+			10,
+			23,
+			24,
+			26,
+			27
+		]
+	},
+	"delivery": {
+		"kind": "result",
+		"status": "delivered"
+	}
+}
